@@ -1,0 +1,41 @@
+A polysulfane is a chemical compound of formula H2Sn, where n > 1 (although disulfane (H2S2) is sometimes excluded). Compounds containing 2 – 8 sulfur atoms have been isolated, longer chain compounds have been detected, but only in solution. H2S2 is colourless, higher members are yellow with the colour increasing with the sulfur content. In the chemical literature, the term polysulfane is sometimes used for compounds containing −(S)n−, e.g. organic polysulfanes R1−(S)n−R2, but this category of organic compound is more typically referred to as a polysulfide.
+
+
+== Structures ==
+Polysulfanes consist of unbranched chains of sulfur atoms terminated with hydrogen atoms. The branched isomer of tetrasulfane H2S4, in which the fourth sulfur is bonded to the central sulfur, would be described as trithiosulfurous acid, S=S(−SH)2. Computations suggests that it is less stable than the linear isomer HS−S−S−SH. The S-S-S angles approach 90° in trisulfane H2S3 and higher polysulfanes.
+
+
+== Reactions and properties ==
+Polysulfanes can easily be oxidised, and are thermodynamically unstable with respect to decomposition (disproportionation) readily to H2S and sulfur:
+
+8 H2Sn → 8 H2S + (n − 1) S8 (in this chemical reaction, S8 is cyclo-octasulfur, one of the allotropes of sulfur)
+This decomposition reaction is catalyzed by alkali. To suppress this behavior, containers for polysulfanes are often pretreated with acid to remove traces of alkali.
+In contrast to the thermodynamic instability of polysulfates, polysulfide anions form spontaneously by treatment of S2− with elemental sulfur:
+
+S2− + (n − 1) S → [Sn]2−
+Beyond H2S and H2S2, many higher polysulfanes H2Sn (n = 3 – 8) are known. They have unbranched sulfur chains. Starting with disulfane H2S2, all known polysulfanes are liquids at room temperature. The density, boiling point and viscosity correlate with chain length. Physical properties of polysulfanes are given in the table below.
+
+They also react with sulfite and cyanide producing thiosulfate and thiocyanate respectively.
+Polysulfanes can be made from polysulfides by pouring a solution of a polysulfide salt into cooled concentrated hydrochloric acid. A mixture of metastable polysulfanes separates as a yellow oil, from which individual compounds may be separated by fractional distillation. Other more selective syntheses are:
+
+Na2Sn + 2 HCl → 2 NaCl + H2Sn (n = 4, 5, 6)
+SnCl2 + 2 H2Sm → 2 HCl + H2Sn+2m
+The reaction of polysulfanes with sulfur dichloride or disulfur dichloride produces long-chain dichloropolysulfanes:
+
+2 SCl2 + H2Sn → 2 HCl + S2+nCl2
+2 S2Cl2 + H2Sn → 2 HCl + S4+nCl2
+The reaction with a sulfite salt (a base) quantitatively decomposes the polysulfane to produce thiosulfate and hydrogen sulfide:
+
+(n − 1) SO2−3 + H2Sn → (n − 1) S2O2−3 + H2S
+Polysulfanes are produced in biology via oxidation of H2S.  As catenated sulfur species with a terminal hydropersulfide (-SSH) group, polysulfanes in aqueous solution at physiological pH self-react, resulting in a complex equilibrium of polysulfane species. Polysulfanes are truncated in biological milieu by H2S/HS– and thiols, forming hydropersulfides/hydropolysulfides and polysulfides. Some representative reactions are below:HSSnSH ⇌ HSSnS– + HSSnSH ⇌ HSSnSSnSH + HS–
+HSSSSH + HS– ⇌ HSSH + HSSS–
+
+HSSnSH + RSH ⇌ H2S + H2S2 + ... + H2SSn + RSSH + RSSSH + ... + RSSnSH
+
+
+== See also ==
+Hydrogen polyoxide − oxygen analogues
+Polythionates
+
+
+== References ==

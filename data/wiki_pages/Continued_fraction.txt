@@ -1,0 +1,277 @@
+A continued fraction is a mathematical expression written as a fraction whose denominator contains a sum involving another fraction, which may itself be a simple or a continued fraction. If this iteration (repetitive process) terminates with a simple fraction, the result is a finite continued fraction; if it continues indefinitely, the result is an infinite continued fraction. The special case in which all numerators {ai} (see image) are equal to one, and all denominators {bi} are positive integers, is referred to as a simple (or regular) continued fraction. Any positive rational number can be expressed as a finite simple continued fraction, and any positive irrational number can be expressed as an infinite simple continued fraction. 
+Different areas of mathematics use different terminology and notation for continued fractions. In number theory, the unqualified term continued fraction usually refers to simple continued fractions, whereas the general case is referred to as generalized continued fractions. In complex analysis and numerical analysis, the general case is usually referred to by the unqualified term continued fraction.
+The numerators and denominators of continued fractions can be sequences {ai},{bi} of numbers or functions.
+
+
+== Formulation ==
+A continued fraction is an expression of the form
+x=b0+a1b1+a2b2+a3b3+a4b4+⋱
+where the an (n > 0) are the partial numerators, the bn are the partial denominators, and the leading term b0 is called the integer part of the continued fraction.
+The successive convergents of the continued fraction are formed by applying the fundamental recurrence formulas:
+x0=A0B0=b0,x1=A1B1=b1b0+a1b1,x2=A2B2=b2(b1b0+a1)+a2b0b2b1+a2, …
+where An is the numerator and Bn is the denominator, called continuants, of the nth convergent. They are given by the three-term recurrence relation 
+An=bnAn−1+anAn−2,Bn=bnBn−1+anBn−2for n≥1
+with initial values
+A−1=1,A0=b0,B−1=0,B0=1.
+If the sequence of convergents {xn} approaches a limit, the continued fraction is convergent and has a definite value. If the sequence of convergents never approaches a limit, the continued fraction is divergent. It may diverge by oscillation (for example, the odd and even convergents may approach two different limits), or it may produce an infinite number of zero denominators Bn.
+
+
+== History ==
+The story of continued fractions begins with the Euclidean algorithm, a procedure for finding the greatest common divisor of two natural numbers m and n. That algorithm introduced the idea of dividing to extract a new remainder – and then dividing by the new remainder repeatedly.
+Nearly two thousand years passed before Bombelli (1579) devised a technique for approximating the roots of quadratic equations with continued fractions in the mid-sixteenth century. Now the pace of development quickened. Just 34 years later, in 1613, Pietro Cataldi introduced the first formal notation for the generalized continued fraction. Cataldi represented a continued fraction as
+a0⋅&n1d1⋅&n2d2⋅&n3d3
+with the dots indicating where the next fraction goes, and each & representing a modern plus sign.
+Late in the seventeenth century John Wallis introduced the term "continued fraction" into mathematical literature. New techniques for mathematical analysis  (Newton's and Leibniz's calculus) had recently come onto the scene, and a generation of Wallis' contemporaries put the new phrase to use.
+In 1744 Euler published De fractionibus continuis dissertatio [An essay on continued fractions]. (A very readable English translation is available.) 
+In 1748 Euler published a theorem showing that a particular kind of continued fraction is equivalent to a certain very general infinite series. Euler's continued fraction formula is still the basis of many modern proofs of convergence of continued fractions.
+In 1761, Johann Heinrich Lambert gave the first proof that π is irrational, by using the following continued fraction for tan x:
+tan⁡(x)=x1+−x23+−x25+−x27+⋱
+Continued fractions can also be applied to problems in number theory, and are especially useful in the study of Diophantine equations. In the late eighteenth century Lagrange used continued fractions to construct the general solution of Pell's equation, thus answering a question that had fascinated mathematicians for more than a thousand years. Lagrange's discovery implies that the canonical continued fraction expansion of the square root of every non-square integer is periodic and that, if the period is of length p > 1, it contains a palindromic string of length p − 1.
+In 1813 Gauss derived from complex-valued hypergeometric functions what are now called Gauss's continued fractions. They can be used to express many elementary functions and some more advanced functions (such as the Bessel functions), as continued fractions that are rapidly convergent almost everywhere in the complex plane.
+
+
+== Notation ==
+The long continued fraction expression displayed in the introduction is easy for an unfamiliar reader to interpret. However, it takes up a lot of space and can be difficult to typeset. So mathematicians have devised several alternative notations. 
+Gottfried Leibniz sometimes used notation like
+x=b0+a1b1+ a2b2+ a3b3+a4b4+⋯.
+An even more concise notation sets each nested fraction on the same line, indicating the nesting by dangling plus signs in the denominators
+x=b0+a1b1 +a2b2 +a3b3 +a4b4 +⋯,
+or sometimes with the plus signs typeset to vertically align with the denominators but not under the fraction bars,
+x=b0+a1b1+a2b2+a3b3+a4b4+⋯.
+Pringsheim wrote a generalized continued fraction this way:
+x=b0+|a1b1|+|a2b2|+|a3b3|+|a4b4|+⋯.
+Carl Friedrich Gauss evoked the more familiar infinite product ∏ when he devised this notation:
+x=b0+Ki=1∞aibi.
+Here, the "K" stands for Kettenbruch, the German word for "continued fraction". This is probably the most compact and convenient way to express continued fractions; however, it is not widely used by English typesetters. (Usually the K should be the same size as ∑ used for a sum or ∏ used for a product, but within this article K appears much smaller than those due to technical limitations.)
+
+
+== Some elementary considerations ==
+Here are some elementary results that are of fundamental importance in the further development of the analytic theory of continued fractions.
+
+
+=== Partial numerators and denominators ===
+If one of the partial numerators an+1 is zero, the infinite continued fraction
+b0+Ki=1∞aibi
+is really just a finite continued fraction with n fractional terms, and therefore a rational function of a1 to an and b0 to bn+1. Such an object is of little interest from the point of view adopted in mathematical analysis, so it is usually assumed that all ai ≠ 0. There is no need to place this restriction on the partial denominators bi.
+
+
+=== The determinant formula ===
+When the nth convergent of a continued fraction
+xn=b0+Ki=1naibi
+is expressed as a simple fraction xn = ⁠An/Bn⁠ we can use the determinant formula
+
+to relate the numerators and denominators of successive convergents xn and xn − 1 to one another. 
+The proof for this can be easily seen by induction.
+
+
+=== The equivalence transformation ===
+If {ci} = {c1, c2, c3, ...} is any infinite sequence of non-zero complex numbers we can prove, by induction, that
+b0+a1b1+a2b2+a3b3+a4b4+⋱=b0+c1a1c1b1+c1c2a2c2b2+c2c3a3c3b3+c3c4a4c4b4+⋱
+where equality is understood as equivalence, which is to say that the successive convergents of the continued fraction on the left are exactly the same as the convergents of the fraction on the right.
+The equivalence transformation is perfectly general, but two particular cases deserve special mention. First, if none of the ai are zero, a sequence {ci} can be chosen to make each partial numerator a 1:
+b0+Ki=1∞aibi=b0+Ki=1∞1cibi
+where c1 = ⁠1/a1⁠, c2 = ⁠a1/a2⁠, c3 = ⁠a2/a1a3⁠, and in general cn+1 = ⁠1/an+1cn⁠.
+Second, if none of the partial denominators bi are zero we can use a similar procedure to choose another sequence {di} to make each partial denominator a 1:
+b0+Ki=1∞aibi=b0+Ki=1∞diai1
+where d1 = ⁠1/b1⁠ and otherwise dn+1 = ⁠1/bnbn+1⁠.
+These two special cases of the equivalence transformation are enormously useful when the general convergence problem is analyzed.
+
+
+=== Notions of convergence ===
+As mentioned in the introduction, the continued fraction
+x=b0+Ki=1∞aibi
+converges if the sequence of convergents {xn} tends to a finite limit. This notion of convergence is very natural, but it is sometimes too restrictive. It is therefore useful to introduce the notion of general convergence of a continued fraction. Roughly speaking, this consists in replacing the Ki=n∞aibi part of the fraction by wn, instead of by 0, to compute the convergents. The convergents thus obtained are called modified convergents. We say that the continued fraction converges generally if there exists a sequence {wn∗} such that the sequence of modified convergents converges for all {wn} sufficiently distinct from {wn∗}. The sequence {wn∗} is then called an exceptional sequence for the continued fraction. See Chapter 2 of Lorentzen & Waadeland (1992) for a rigorous definition.
+There also exists a notion of absolute convergence for continued fractions, which is based on the notion of absolute convergence of a series: a continued fraction is said to be absolutely convergent when the series
+f=∑n(fn−fn−1),
+where fn=Ki=1naibi are the convergents of the continued fraction, converges absolutely. The Śleszyński–Pringsheim theorem provides a sufficient condition for absolute convergence.
+Finally, a continued fraction of one or more complex variables is uniformly convergent in an open neighborhood Ω when its convergents converge uniformly on Ω; that is, when for every ε > 0 there exists M such that for all n > M, for all z∈Ω,
+|f(z)−fn(z)|<ε.
+
+
+=== Even and odd convergents ===
+It is sometimes necessary to separate a continued fraction into its even and odd parts. For example, if the continued fraction diverges by oscillation between two distinct limit points p and q, then the sequence {x0, x2, x4, ...} must converge to one of these, and {x1, x3, x5, ...} must converge to the other. In such a situation it may be convenient to express the original continued fraction as two different continued fractions, one of them converging to p, and the other converging to q.
+The formulas for the even and odd parts of a continued fraction can be written most compactly if the fraction has already been transformed so that all its partial denominators are unity. Specifically, if
+x=Ki=1∞ai1
+is a continued fraction, then the even part xeven and the odd part xodd are given by
+xeven=a11+a2−a2a31+a3+a4−a4a51+a5+a6−a6a71+a7+a8−⋱
+and
+xodd=a1−a1a21+a2+a3−a3a41+a4+a5−a5a61+a6+a7−a7a81+a8+a9−⋱
+respectively. More precisely, if the successive convergents of the continued fraction x are {x1, x2, x3, ...}, then the successive convergents of xeven as written above are {x2, x4, x6, ...}, and the successive convergents of xodd are {x1, x3, x5, ...}.
+
+
+=== Conditions for irrationality ===
+If a1, a2,... and b1, b2,... are positive integers with ak ≤ bk for all sufficiently large k, then
+x=b0+Ki=1∞aibi
+converges to an irrational limit.
+
+
+=== Fundamental recurrence formulas ===
+The partial numerators and denominators of the fraction's successive convergents are related by the fundamental recurrence formulas:
+A−1=1B−1=0A0=b0B0=1An+1=bn+1An+an+1An−1Bn+1=bn+1Bn+an+1Bn−1
+The continued fraction's successive convergents are then given by
+xn=AnBn.
+These recurrence relations are due to John Wallis (1616–1703) and Leonhard Euler (1707–1783).
+These recurrence relations are simply a different notation for the relations obtained by Pietro Antonio Cataldi (1548-1626).
+As an example, consider the simple continued fraction in canonical form that represents the golden ratio φ:
+φ=1+11+11+11+11+⋱
+Applying the fundamental recurrence formulas we find that the successive numerators An are {1, 2, 3, 5, 8, 13, ...} and the successive denominators Bn are {1, 1, 2, 3, 5, 8, ...}, the Fibonacci numbers. Since all the partial numerators in this example are equal to one, the determinant formula assures us that the absolute value of the difference between successive convergents approaches zero quite rapidly.
+
+
+== Linear fractional transformations ==
+A linear fractional transformation (LFT) is a complex function of the form
+w=f(z)=az+bcz+d,
+where z is a complex variable, and a, b, c, d are arbitrary complex constants such that cz + d ≠ 0. An additional restriction that ad ≠ bc is customarily imposed, to rule out the cases in which w = f(z) is a constant. The linear fractional transformation, also known as a Möbius transformation, has many fascinating properties. Four of these are of primary importance in developing the analytic theory of continued fractions.
+
+If c ≠ 0 the LFT has one or two fixed points. This can be seen by considering the equation f(z)=z⇒az+b=cz2+dz⇒cz2+(d−a)z−b=0, which is clearly a quadratic equation in z. The roots of this equation are the fixed points of f(z). If the discriminant (d − a)2 + 4bc is zero the LFT fixes a single point; otherwise it has two fixed points.
+If ad ≠ bc the LFT is an invertible conformal mapping of the extended complex plane onto itself. In other words, this LFT has an inverse function z=g(w)=+dw−b−cw+a such that f(g(z)) = g(f(z)) = z for every point z in the extended complex plane, and both f and g preserve angles and shapes at vanishingly small scales. From the form of z = g(w) we see that g is also an LFT.
+The composition of two different LFTs for which ad ≠ bc is itself an LFT for which ad ≠ bc. In other words, the set of all LFTs for which ad ≠ bc is closed under composition of functions. The collection of all such LFTs, together with the "group operation" composition of functions, is known as the automorphism group of the extended complex plane.
+If a = 0 the LFT reduces to w=f(z)=bcz+d, which is a very simple meromorphic function of z with one simple pole (at −⁠d/c⁠) and a residue equal to ⁠b/c⁠. (See also Laurent series.)
+
+
+=== The continued fraction as a composition of LFTs ===
+Consider a sequence of simple linear fractional transformations
+τ0(z)=b0+z,τ1(z)=a1b1+z,τ2(z)=a2b2+z,τ3(z)=a3b3+z,⋮
+Here we use τ to represent each simple LFT, and we adopt the conventional circle notation for composition of functions. We also introduce a new symbol Τn to represent the composition of n + 1 transformations τi; that is,
+𝑻1(z)=τ0∘τ1(z)=τ0(τ1(z)),𝑻2(z)=τ0∘τ1∘τ2(z)=τ0(τ1(τ2(z))),
+and so forth. By direct substitution from the first set of expressions into the second we see that
+𝑻1(z)=τ0∘τ1(z)=b0+a1b1+z𝑻2(z)=τ0∘τ1∘τ2(z)=b0+a1b1+a2b2+z
+and, in general,
+𝑻𝒏(z)=τ0∘τ1∘τ2∘⋯∘τn(z)=b0+Ki=1naibi
+where the last partial denominator in the finite continued fraction K is understood to be bn + z. And, since bn + 0 = bn, the image of the point z = 0 under the iterated LFT Τn is indeed the value of the finite continued fraction with n partial numerators:
+𝑻𝒏(0)=𝑻𝒏+1(∞)=b0+Ki=1naibi.
+
+
+=== A geometric interpretation ===
+Defining a finite continued fraction as the image of a point under the iterated linear fractional transformation Τn(z) leads to a geometric interpretation of infinite continued fractions.
+The relationship
+xn=b0+Ki=1naibi=AnBn=𝑻𝒏(0)=𝑻𝒏+1(∞)
+can be understood by rewriting Τn(z) and Τn+1(z) in terms of the fundamental recurrence formulas:
+𝑻𝒏(z)=(bn+z)An−1+anAn−2(bn+z)Bn−1+anBn−2𝑻𝒏(z)=zAn−1+AnzBn−1+Bn;𝑻𝒏+1(z)=(bn+1+z)An+an+1An−1(bn+1+z)Bn+an+1Bn−1𝑻𝒏+1(z)=zAn+An+1zBn+Bn+1.
+In the first of these equations the ratio tends toward ⁠An/Bn⁠ as z tends toward zero. In the second, the ratio tends toward ⁠An/Bn⁠ as z tends to infinity. This leads us to our first geometric interpretation. If the continued fraction converges, the successive convergents ⁠An/Bn⁠ are eventually arbitrarily close together. Since the linear fractional transformation Τn(z) is a continuous mapping, there must be a neighborhood of z = 0 that is mapped into an arbitrarily small neighborhood of Τn(0) = ⁠An/Bn⁠. Similarly, there must be a neighborhood of the point at infinity which is mapped into an arbitrarily small neighborhood of Τn(∞) = ⁠An−1/Bn−1⁠. So if the continued fraction converges the transformation Τn(z) maps both very small z and very large z into an arbitrarily small neighborhood of x, the value of the continued fraction, as n gets larger and larger.
+For intermediate values of z, since the successive convergents are getting closer together we must have
+An−1Bn−1≈AnBn⇒An−1An≈Bn−1Bn=k
+where k is a constant, introduced for convenience. But then, by substituting in the expression for Τn(z) we obtain
+𝑻𝒏(z)=zAn−1+AnzBn−1+Bn=AnBn(zAn−1An+1zBn−1Bn+1)≈AnBn(zk+1zk+1)=AnBn
+so that even the intermediate values of z (except when z ≈ −k−1) are mapped into an arbitrarily small neighborhood of x, the value of the continued fraction, as n gets larger and larger. Intuitively, it is almost as if the convergent continued fraction maps the entire extended complex plane into a single point.
+Notice that the sequence {Τn}  lies within the automorphism group of the extended complex plane, since each Τn is a linear fractional transformation for which ab ≠ cd. And every member of that automorphism group maps the extended complex plane into itself: not one of the Τn can possibly map the plane into a single point. Yet in the limit the sequence {Τn}  defines an infinite continued fraction which (if it converges) represents a single point in the complex plane.
+When an infinite continued fraction converges, the corresponding sequence {Τn}  of LFTs "focuses" the plane in the direction of x, the value of the continued fraction. At each stage of the process a larger and larger region of the plane is mapped into a neighborhood of x, and the smaller and smaller region of the plane that's left over is stretched out ever more thinly to cover everything outside that neighborhood.
+For divergent continued fractions, we can distinguish three cases:
+
+The two sequences {Τ2n−1}  and {Τ2n}  might themselves define two convergent continued fractions that have two different values, xodd and xeven. In this case the continued fraction defined by the sequence {Τn}  diverges by oscillation between two distinct limit points. And in fact this idea can be generalized: sequences {Τn}  can be constructed that oscillate among three, or four, or indeed any number of limit points. Interesting instances of this case arise when the sequence {Τn}  constitutes a subgroup of finite order within the group of automorphisms over the extended complex plane.
+The sequence {Τn}  may produce an infinite number of zero denominators Bi while also producing a subsequence of finite convergents. These finite convergents may not repeat themselves or fall into a recognizable oscillating pattern. Or they may converge to a finite limit, or even oscillate among multiple finite limits. No matter how the finite convergents behave, the continued fraction defined by the sequence {Τn}  diverges by oscillation with the point at infinity in this case.
+The sequence {Τn}  may produce no more than a finite number of zero denominators Bi. while the subsequence of finite convergents dances wildly around the plane in a pattern that never repeats itself and never approaches any finite limit either.
+
+Interesting examples of cases 1 and 3 can be constructed by studying the simple continued fraction
+x=1+z1+z1+z1+z1+⋱
+where z is any real number such that z < −⁠1/4⁠.
+
+
+== Euler's continued fraction formula ==
+
+Euler proved the following identity:
+a0+a0a1+a0a1a2+⋯+a0a1a2⋯an=a01−a11+a1−a21+a2−⋯an1+an.
+From this many other results can be derived, such as
+1u1+1u2+1u3+⋯+1un=1u1−u12u1+u2−u22u2+u3−⋯un−12un−1+un,
+and
+1a0+xa0a1+x2a0a1a2+⋯+xna0a1a2…an=1a0−a0xa1+x−a1xa2+x−⋯an−1xan+x.
+Euler's formula connecting continued fractions and series is the motivation for the fundamental inequalities, and also the basis of elementary approaches to the convergence problem.
+
+
+== Examples ==
+
+
+=== Transcendental functions and numbers ===
+Here are two continued fractions that can be built via Euler's identity.
+ex=x00!+x11!+x22!+x33!+x44!+⋯=1+x1−1x2+x−2x3+x−3x4+x−⋱
+log⁡(1+x)=x11−x22+x33−x44+⋯=x1−0x+12x2−1x+22x3−2x+32x4−3x+⋱
+Here are additional generalized continued fractions:
+arctan⁡xy=xy1y2+(1xy)23y2−1x2+(3xy)25y2−3x2+(5xy)27y2−5x2+⋱=x1y+(1x)23y+(2x)25y+(3x)27y+⋱
+exy=1+2x2y−x+x26y+x210y+x214y+x218y+⋱⇒e2=7+25+17+19+111+⋱
+log⁡(1+xy)=xy+1x2+1x3y+2x2+2x5y+3x2+⋱=2x2y+x−(1x)23(2y+x)−(2x)25(2y+x)−(3x)27(2y+x)−⋱
+This last is based on an algorithm derived by Aleksei Nikolaevich Khovansky in the 1970s.
+Example: the natural logarithm of 2 (= [0; 1, 2, 3, 1, 5, ⁠2/3⁠, 7, ⁠1/2⁠, 9, ⁠2/5⁠,..., 2k − 1, ⁠2/k⁠,...] ≈ 0.693147...):
+log⁡2=log⁡(1+1)=11+12+13+22+25+32+⋱=23−129−2215−3221−⋱
+
+
+==== π ====
+Here are three of π's best-known generalized continued fractions, the first and third of which are derived from their respective arctangent formulas above by setting x = y = 1 and multiplying by 4. The Leibniz formula for π:
+π=41+122+322+522+⋱=∑n=0∞4(−1)n2n+1=41−43+45−47+−⋯
+converges slowly, requiring roughly 3 × 10n terms to achieve n correct decimal places.
+The series derived by Nilakantha Somayaji:
+π=3+126+326+526+⋱=3−∑n=1∞(−1)nn(n+1)(2n+1)=3+11⋅2⋅3−12⋅3⋅5+13⋅4⋅7−+⋯
+also converges quite slowly, requiring nearly 50 terms for five decimals and nearly 120 for six. Both converge sublinearly.
+On the other hand:
+π=41+123+225+327+⋱=4−1+16−134+163145−44551+16601−138341+−⋯
+converges linearly, adding at least three digits of precision per four terms, a pace slightly faster than the arcsine formula for π:
+π=6sin−1(12)=∑n=0∞3⋅(2nn)16n(2n+1)=3160⋅1+6161⋅3+18162⋅5+60163⋅7+⋯
+which adds at least three decimal digits per five terms.
+
+Note: this continued fraction's rate of convergence μ tends to 3 − √8 ≈ 0.1715729, hence ⁠1/μ⁠ tends to 3 + √8 ≈ 5.828427, whose common logarithm is 0.7655... ≈ ⁠13/17⁠ > ⁠3/4⁠. The same ⁠1/μ⁠ = 3 + √8 (the silver ratio squared) also is observed in the unfolded general continued fractions of both the natural logarithm of 2 and the nth root of 2 (which works for any integer n > 1) if calculated using 2 = 1 + 1. For the folded general continued fractions of both expressions, the rate convergence μ = (3 − √8)2 = 17 − √288 ≈ 0.02943725, hence ⁠1/μ⁠ = (3 + √8)2 = 17 + √288 ≈ 33.97056, whose common logarithm is 1.531... ≈ ⁠26/17⁠ > ⁠3/2⁠, thus adding at least three digits per two terms. This is because the folded GCF folds each pair of fractions from the unfolded GCF into one fraction, thus doubling the convergence pace. The Manny Sardina reference further explains "folded" continued fractions.
+Note: Using the continued fraction for arctan ⁠x/y⁠ cited above with the best-known Machin-like formula provides an even more rapidly, although still linearly, converging expression: π=16tan−115−4tan−11239=165+1215+2225+3235+⋱−4239+12717+221195+321673+⋱.
+
+
+=== Roots of positive numbers ===
+The nth root of any positive number zm can be expressed by restating z = xn + y, resulting in
+zmn=(xn+y)mn=xm+mynxn−m+(n−m)y2xm+(n+m)y3nxn−m+(2n−m)y2xm+(2n+m)y5nxn−m+(3n−m)y2xm+⋱
+which can be simplified, by folding each pair of fractions into one fraction, to
+zmn=xm+2xm⋅myn(2xn+y)−my−(12n2−m2)y23n(2xn+y)−(22n2−m2)y25n(2xn+y)−(32n2−m2)y27n(2xn+y)−(42n2−m2)y29n(2xn+y)−⋱.
+The square root of z is a special case with m = 1 and n = 2:
+z=x2+y=x+y2x+y2x+3y6x+3y2x+⋱=x+2x⋅y2(2x2+y)−y−1⋅3y26(2x2+y)−3⋅5y210(2x2+y)−⋱
+which can be simplified by noting that ⁠5/10⁠ = ⁠3/6⁠ = ⁠1/2⁠:
+z=x2+y=x+y2x+y2x+y2x+y2x+⋱=x+2x⋅y2(2x2+y)−y−y22(2x2+y)−y22(2x2+y)−⋱.
+The square root can also be expressed by a periodic continued fraction, but the above form converges more quickly with the proper x and y.
+
+
+==== Example 1 ====
+The cube root of two (21/3 or 3√2 ≈ 1.259921...) can be calculated in two ways:
+Firstly, "standard notation" of x = 1, y = 1, and 2z − y = 3:
+23=1+13+22+49+52+715+82+1021+112+⋱=1+2⋅19−1−2⋅427−5⋅745−8⋅1063−11⋅1381−⋱.
+Secondly, a rapid convergence with x = 5, y = 3 and 2z − y = 253:
+23=54+0.550+25+4150+55+7250+85+10350+115+⋱=54+2.5⋅1253−1−2⋅4759−5⋅71265−8⋅101771−⋱.
+
+
+==== Example 2 ====
+Pogson's ratio (1001/5 or 5√100 ≈ 2.511886...), with x = 5, y = 75 and 2z − y = 6325:
+1005=52+3250+125+18750+275+331250+425+⋱=52+5⋅31265−3−12⋅183795−27⋅336325−42⋅488855−⋱.
+
+
+==== Example 3 ====
+The twelfth root of two (21/12 or 12√2 ≈ 1.059463...), using "standard notation":
+212=1+112+112+1336+232+2560+352+3784+472+⋱=1+2⋅136−1−11⋅13108−23⋅25180−35⋅37252−47⋅49324−⋱.
+
+
+==== Example 4 ====
+Equal temperament's perfect fifth (27/12 or 12√27 ≈ 1.498307...), with m = 7:
+With "standard notation":
+2712=1+712+52+1936+172+3160+292+4384+412+⋱=1+2⋅736−7−5⋅19108−17⋅31180−29⋅43252−41⋅55324−⋱.
+A rapid convergence with x = 3, y = −7153, and 2z − y = 219 + 312:
+2712=12312−715312=32−0.5⋅71534⋅312−11⋅71536−13⋅715312⋅312−23⋅71536−25⋅715320⋅312−35⋅71536−37⋅715328⋅312−47⋅71536−⋱
+2712=32−3⋅715312(219+312)+7153−11⋅13⋅7153236(219+312)−23⋅25⋅7153260(219+312)−35⋅37⋅7153284(219+312)−⋱.
+More details on this technique can be found in General Method for Extracting Roots using (Folded) Continued Fractions.
+
+
+== Higher dimensions ==
+Another meaning for generalized continued fraction is a generalization to higher dimensions. For example, there is a close relationship between the simple continued fraction in canonical form for the irrational real number α, and the way integer lattice points in two dimensions lie to either side of the line y = αx. Generalizing this idea, one might ask about something related to lattice points in three or more dimensions. One reason to study this area is to quantify the mathematical coincidence idea; for example, for monomials in several real numbers, take the logarithmic form and consider how small it can be.  Another reason is to find a possible solution to Hermite's problem.
+There have been numerous attempts to construct a generalized theory. Notable efforts in this direction were made by Felix Klein (the Klein polyhedron), Georges Poitou and George Szekeres.
+
+
+== See also ==
+Convergence problem
+Gauss's continued fraction
+Infinite compositions of analytic functions
+Khinchin's constant
+Lentz's algorithm
+Padé table
+Solving quadratic equations with continued fractions
+
+
+== Notes ==
+
+
+== References ==
+
+
+== External links ==
+
+The first twenty pages of Steven R. Finch, Mathematical Constants, Cambridge University Press, 2003, ISBN 0-521-81805-2, contains generalized continued fractions for √2 and the golden mean.
+OEIS sequence A133593 ("Exact" continued fraction for Pi)

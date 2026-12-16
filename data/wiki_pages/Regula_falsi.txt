@@ -1,0 +1,201 @@
+In mathematics, the regula falsi, method of false position, or false position method is a family of algorithms used to solve linear equations and smooth nonlinear equations for a single unknown value.
+In its oldest known examples found in cuneiform and hieroglyphic writings, the method replaces simple trial and error with proportional correction of an initial guess.  In modern usage, the method relies on linear interpolation based on two different guesses.
+
+
+== Two historical types ==
+Two basic types of false position method can be distinguished historically, simple false position and double false position.
+Simple false position is aimed at solving problems involving direct proportion and can be thought
+of as an early algorithm for division. Such problems can be written algebraically in the form: determine x such that
+
+ax=b,
+if a and b are known. The method begins by using a test input value x′, and finding the corresponding output value b′ by multiplication:  ax′  = b′. The correct answer is then found by proportional adjustment, x=x′b/b′.
+As an example, consider problem 26 in the Rhind papyrus, which asks for a solution of (written in modern notation) the equation x + ⁠x/4⁠ = 15. This is solved by false position. First, guess that x = 4 to obtain, on the left, 4 + ⁠4/4⁠ = 5. This guess is a good choice since it produces an integer value. However, 4 is not the solution of the original equation, as it gives a value which is three times too small. To compensate, multiply x (currently set to 4) by 3 and substitute again to get 12 + ⁠12/4⁠ = 15, verifying that the solution is x = 12.
+Double false position is aimed at solving more difficult problems that can be written algebraically in the form: determine x such that
+
+f(x)=ax+c=0,
+if it is known that
+
+f(x1)=b1;f(x2)=b2.
+Double false position is mathematically equivalent to linear interpolation. By using a pair of test inputs and the corresponding pair of outputs, the result of this algorithm given by,
+
+x=b1x2−b2x1b1−b2,
+would be memorized and carried out by rote. Indeed, the rule as given by Robert Recorde in his Ground of Artes (c. 1542) is:
+
+For an affine linear function,
+
+f(x)=ax+c,
+double false position provides the exact solution, while for a nonlinear function f it provides an approximation that can be successively improved by iteration.
+
+
+== History ==
+The simple false position technique is found in cuneiform tablets from ancient Babylonian mathematics, and in papyri from ancient Egyptian mathematics.
+Double false position arose in late antiquity as a purely arithmetical algorithm. In the ancient Chinese mathematical text called The Nine Chapters on the Mathematical Art (九章算術), dated from 200 BC to AD 100, most of Chapter 7 was devoted to the algorithm. There, the procedure was justified by concrete arithmetical arguments, then applied creatively to a wide variety of story problems, including one involving what we would call secant lines on a conic section. A more typical example is this "joint purchase" problem involving an "excess and deficit" condition:
+
+Now an item is purchased jointly; everyone contributes 8 [coins], the excess is 3; everyone contributes 7, the deficit is 4. Tell: The number of people, the item price, what is each? Answer: 7 people, item price 53.
+
+Between the 9th and 10th centuries, the Egyptian mathematician Abu Kamil wrote a now-lost treatise on the use of double false position, known as the Book of the Two Errors (Kitāb al-khaṭāʾayn). The oldest surviving writing on double false position from the Middle East is that of Qusta ibn Luqa (10th century), an  Arab mathematician from Baalbek, Lebanon. He justified the technique by a formal, Euclidean-style geometric proof. Within the tradition of medieval Muslim mathematics, double false position was known as hisāb al-khaṭāʾayn ("reckoning by two errors"). It was used for centuries to solve practical problems such as commercial and juridical questions (estate partitions according to rules of Quranic inheritance), as well as purely recreational problems. The algorithm was often memorized with the aid of mnemonics, such as a verse attributed to Ibn al-Yasamin and balance-scale diagrams explained by al-Hassar and Ibn al-Banna, all three being mathematicians of Moroccan origin.
+Leonardo of Pisa (Fibonacci) devoted Chapter 13 of his book Liber Abaci (AD 1202) to explaining and demonstrating the uses of double false position, terming the method regulis elchatayn after the al-khaṭāʾayn method that he had learned from Arab sources. In 1494, Pacioli used the term el cataym in his book Summa de arithmetica, probably taking the term from Fibonacci. Other European writers would follow Pacioli and sometimes provided a translation into Latin or the vernacular. For instance, Tartaglia translates the Latinized version of Pacioli's term into the vernacular "false positions" in 1556. Pacioli's term nearly disappeared in the 16th century European works and the technique went by various names such as "Rule of False", "Rule of Position" and "Rule of False Position". Regula Falsi appears as the Latinized version of Rule of False as early as 1690.
+Several 16th-century European authors felt the need to apologize for the name of the method in a science that seeks to find the truth. For instance, in 1568 Humphrey Baker says:
+
+The Rule of falsehoode is so named not for that it teacheth anye deceyte or falsehoode, but that by fayned numbers taken at all aduentures, it teacheth to finde out the true number that is demaunded, and this of all the vulgar Rules which are in practise) is ye most excellence.
+
+
+== Numerical analysis ==
+The method of false position provides an exact solution for linear functions, but more direct algebraic techniques have supplanted its use for these functions. However, in numerical analysis, double false position became a root-finding algorithm used in iterative numerical approximation techniques.
+Many equations, including most of the more complicated ones, can be solved only by iterative numerical approximation. This consists of trial and error, in which various values of the unknown quantity are tried. That trial-and-error may be guided by calculating, at each step of the procedure, a new estimate for the solution. There are many ways to arrive at a calculated-estimate and regula falsi provides one of these.
+Given an equation, move all of its terms to one side so that it has the form, f (x) = 0, where f is some function of the unknown variable x. A value c that satisfies this equation, that is, f (c) = 0, is called a root or zero of the function f and is a solution of the original equation. If f is a continuous function and there exist two points a0 and b0 such that f (a0) and f (b0) are of opposite signs, then, by the intermediate value theorem, the function f has a root in the interval (a0, b0).
+There are many root-finding algorithms that can be used to obtain approximations to such a root. One of the most common is Newton's method, but it can fail to find a root under certain circumstances and it may be computationally costly since it requires a computation of the function's derivative. Other methods are needed and one general class of methods are the two-point bracketing methods. These methods proceed by producing a sequence of shrinking intervals [ak, bk], at the kth step, such that (ak, bk) contains a root of f.
+
+
+=== Two-point bracketing methods ===
+These methods start with two x-values, initially found by trial-and-error, at which f (x) has opposite signs. Under the continuity assumption, a root of f is guaranteed to lie between these two values, that is to say, these values "bracket" the root. A point strictly between these two values is then selected and used to create a smaller interval that still brackets a root. If c is the point selected, then the smaller interval goes from c to the endpoint where f (x) has the sign opposite that of f (c). In the improbable case that f (c) = 0, a root has been found and the algorithm stops. Otherwise, the procedure is repeated as often as necessary to obtain an approximation to the root to any desired accuracy.
+The point selected in any current interval can be thought of as an estimate of the solution. The different variations of this method involve different ways of calculating this solution estimate.
+Preserving the bracketing and ensuring that the solution estimates lie in the interior of the bracketing intervals guarantees that the solution estimates will converge toward the solution, a guarantee not available with other root finding methods such as Newton's method or the secant method.
+The simplest variation, called the bisection method, calculates the solution estimate as the midpoint of the bracketing interval. That is, if at step k, the current bracketing interval is [ak, bk], then the new solution estimate ck is obtained by, 
+
+ck=ak+bk2.
+This ensures that ck is between ak and bk, thereby guaranteeing convergence toward the solution.
+Since the bracketing interval's length is halved at each step, the bisection method's error is, on average, halved with each iteration. Hence, every 3 iterations, the method gains approximately a factor of 23, i.e. roughly a decimal place, in accuracy.  This is commonly referred to as 1st-order convergence, meaning the number of digits of precision is proportional to the number of iterations used.
+
+
+=== The regula falsi (false position) method ===
+
+The convergence rate of the bisection method could possibly be improved by using a different solution estimate.
+The regula falsi method calculates the new solution estimate as the x-intercept of the line segment joining the endpoints of the function on the current bracketing interval. Essentially, the root is being approximated by replacing the actual function by a line segment on the bracketing interval and then using the classical double false position formula on that line segment.
+More precisely, suppose that in the k-th iteration the bracketing interval is (ak,  bk). Construct the line through the points (ak, f (ak)) and (bk, f (bk)), as illustrated. This line is a secant or chord of the graph of the function f. In point-slope form, its equation is given by
+
+y−f(bk)=f(bk)−f(ak)bk−ak(x−bk).
+Now choose ck to be the x-intercept of this line, that is, the value of x for which y = 0, and substitute these values to obtain
+
+f(bk)+f(bk)−f(ak)bk−ak(ck−bk)=0.
+Solving this equation for ck gives:
+
+ck=bk−f(bk)bk−akf(bk)−f(ak)=akf(bk)−bkf(ak)f(bk)−f(ak).
+This last symmetrical form has a computational advantage when using floating-point arithmetic:  As a solution is approached, ak and bk will be very close together, and nearly always of the same sign. Such a subtraction can lose precision through cancellation. Because f (bk) and f (ak) are always of opposite sign the “subtraction” in the numerator of the improved formula is effectively an addition (as is the subtraction in the denominator too).
+At iteration number k, the number ck is calculated as above and then, if f (ak) and f (ck) have the same sign, set ak + 1 = ck and bk + 1 = bk, otherwise set ak + 1 = ak and bk + 1 = ck. This process is repeated until the root is approximated sufficiently well.
+The above formula is also used in the secant method.
+For nonlinear functions, once the interval of search
+shrinks far enough that the second derivative has constant sign throughout the interval, one endpoint
+of the search becomes fixed, while the other converges to the root.  Thus, the best estimate of the solution
+is the last calculated value of ck.  However, because the interval stops shrinking, regula falsi can not match the bisection method's guarantee of precision.  In some cases, rate of convergence can drop below that of the bisection method.  Modified versions of regula falsi are generally to be preferred because they can fix these shortcomings at minimal cost.
+
+
+== Analysis ==
+Since the initial end-points
+a0 and b0 are chosen such that f (a0) and f (b0) are of opposite signs, at each step, one of the end-points will get closer to a root of f.
+If the second derivative of f is of constant sign (so there is no inflection point) in the interval,
+then one endpoint (the one where f also has the same sign) will remain fixed for all subsequent
+iterations while the converging endpoint becomes updated.  As a result,
+unlike the bisection method, the width of the bracket does not tend to
+zero (unless the zero is at an inflection point around which sign(f ) = −sign(f")).  As a consequence, the linear approximation to f (x), which is used to pick the false position,
+does not improve as rapidly as possible.
+One example of this phenomenon is the function 
+
+f(x)=2x3−4x2+3x
+on the initial bracket
+[−1,1].  The left end, −1, is never replaced (it does not change at first and after the first three iterations, f" is negative on the interval) and thus the width
+of the bracket never falls below 1.  Hence, the right endpoint approaches 0 at
+a linear rate (the number of accurate digits grows linearly, with a rate of convergence of 2/3).
+For discontinuous functions, this method can only be expected to find a point where the function changes sign (for example at x = 0 for 1/x or the sign function).  In addition to sign changes, it is also possible for the method to converge to a point where the limit of the function is zero, even if the function is undefined (or has another value) at that point (for example at x = 0 for the function given by f (x) = abs(x) − x2 when x ≠ 0 and by f (0) = 5, starting with the interval [-0.5, 3.0]).
+It is mathematically possible with discontinuous functions for the method to fail to converge to a zero limit or sign change, but this is not a problem in practice since it would require an infinite sequence of coincidences for both endpoints to get stuck converging to discontinuities where the sign does not change, for example at x = ±1 in 
+
+f(x)=1(x−1)2+1(x+1)2.
+The method of bisection avoids this hypothetical convergence problem.
+
+
+== Improvements in regula falsi ==
+Though regula falsi always converges, usually considerably faster than bisection, there are situations that can slow its convergence – sometimes to a prohibitive degree. This problem is not unique to regula falsi: other than bisection, all of the numerical equation-solving methods can have a slow-convergence or no-convergence problem under some conditions. Sometimes, Newton's method and the secant method diverge instead of converging – and often do so under the same conditions that slow regula falsi's convergence.
+But, though regula falsi is one of the best methods, and even in its original un-improved version would often be the best choice; for example, when Newton's isn't used because the derivative is prohibitively time-consuming to evaluate, or when Newton's and Successive-Substitutions have failed to converge.
+Regula falsi's failure mode is easy to detect: The same end-point is retained twice in a row. The problem is easily remedied by picking instead a modified false position, chosen to avoid slowdowns due to those relatively unusual unfavorable situations. A number of such improvements to regula falsi have been proposed; two of them, the Illinois algorithm and the Anderson–Björk algorithm, are described below.
+
+
+=== The Illinois algorithm ===
+The Illinois algorithm halves the y-value of the retained end point in the next estimate computation when the new y-value (that is, f (ck)) has the same sign as the previous one (f (ck − 1)), meaning that the end point of the previous step will be retained. Hence:
+
+ck=12f(bk)ak−f(ak)bk12f(bk)−f(ak)
+or
+
+ck=f(bk)ak−12f(ak)bkf(bk)−12f(ak),
+down-weighting one of the endpoint values to force the next ck to occur on that side of the function. The factor ⁠1/2⁠ used above may look arbitrary, but it guarantees superlinear convergence (asymptotically, the algorithm will perform two regular steps after any modified step, and has order of convergence 1.442). There are other ways to pick the rescaling which give even better superlinear convergence rates.
+The above adjustment to regula falsi is called the Illinois algorithm by some scholars. Ford (1995) summarizes and analyzes this and other similar superlinear variants of the method of false position.
+
+
+=== Anderson–Björck algorithm ===
+Suppose that in the k-th iteration the bracketing interval is [ak,  bk] and that the functional value of the new calculated estimate ck has the same sign as f (bk). In this case, the new bracketing interval [ak + 1, bk + 1] = [ak, ck] and the left-hand endpoint has been retained.
+(So far, that's the same as ordinary Regula Falsi and the Illinois algorithm.)
+But, whereas the Illinois algorithm would multiply f (ak) by ⁠1/2⁠, Anderson–Björck algorithm multiplies it by m, where m has one of the two following values:
+m′=1−f(ck)f(bk),m={m′if m′>0,12otherwise.
+For simple roots, Anderson–Björck performs very well in practice.
+
+
+=== ITP method ===
+
+Given κ1∈(0,∞),κ2∈[1,1+ϕ), n1/2≡⌈(b0−a0)/2ϵ⌉  and n0∈[0,∞)  where ϕ is the golden ration 12(1+5), in each iteration j=0,1,2...  the ITP method calculates the point xITP following three steps:
+
+[Interpolation Step]  Calculate the bisection and the regula falsi points:   x1/2≡a+b2   and   xf≡bf(a)−af(b)f(a)−f(b) ;
+[Truncation Step] Perturb the estimator towards the center:  xt≡xf+σδ  where  σ≡sign(x1/2−xf) and δ≡min⁡{κ1|b−a|κ2,|x1/2−xf|} ;
+[Projection Step] Project the estimator to minmax interval: xITP≡x1/2−σρk where ρk≡min⁡{ϵ2n1/2+n0−j−b−a2,|xt−x1/2|}.
+The value of the function f(xITP) on this point is queried, and the interval is then reduced to bracket the root by keeping the sub-interval with function values of opposite sign on each end. This three step procedure guarantees that the minmax properties of the bisection method are enjoyed by the estimate as well as the superlinear convergence of the secant method. And, is observed to outperform both bisection and interpolation based methods under smooth and non-smooth functions.
+
+
+== Practical considerations ==
+When solving one equation, or just a few, using a computer, the bisection method is an adequate choice. Although bisection isn't as fast as the other methods—when they're at their best and don't have a problem—bisection nevertheless is guaranteed to converge at a useful rate, roughly halving the error with each iteration – gaining roughly a decimal place of accuracy with every 3 iterations.
+For manual calculation, by calculator, one tends to want to use faster methods, and they usually, but not always, converge faster than bisection. But a computer, even using bisection, will solve an equation, to the desired accuracy, so rapidly that there's no need to try to save time by using a less reliable method—and every method is less reliable than bisection.
+An exception would be if the computer program had to solve equations very many times during its run. Then the time saved by the faster methods could be significant.
+Then, a program could start with Newton's method, and, if Newton's isn't converging, switch to regula falsi, maybe in one of its improved versions, such as the Illinois or Anderson–Björck versions. Or, if even that isn't converging as well as bisection would, switch to bisection, which always converges at a useful, if not spectacular, rate.
+When the change in y has become very small, and x is also changing very little, then Newton's method most likely will not run into trouble, and will converge. So, under those favorable conditions, one could switch to Newton's method if one wanted the error to be very small and wanted very fast convergence.
+
+
+== Example: Growth of a bulrush ==
+In chapter 7 of The Nine Chapters, a root finding problem can be translated to modern language as follows:
+
+Excess And Deficit Problem #11:
+
+A bulrush grew 3 units on its first day. At the end of each day, the plant is observed to have grown by ⁠1/2⁠ of the previous day's growth.
+A club-rush grew 1 unit on its first day. At the end of each day, the plant has grown by 2 times as much as the previous day's growth.
+Find the time [in fractional days] that the club-rush becomes as tall as the bulrush.
+Answer: (2+613) days; the height is (4+810+6130) units.
+Explanation:
+
+Suppose it is day 2. The club-rush is shorter than the bulrush by 1.5 units.
+Suppose it is day 3. The club-rush is taller than the bulrush by 1.75 units. ∎
+
+To understand this, we shall model the heights of the plants on day n (n = 1, 2, 3...) after a geometric series.
+
+B(n)=∑i=1n3⋅12i−1Bulrush
+C(n)=∑i=1n1⋅2i−1Club-rush
+For the sake of better notations, let  k=i−1 . Rewrite the plant height series  B(n), C(n)  in terms of k and invoke the formula for a geometric series.
+
+ B(n)=∑k=0n−13⋅12k=3(1−(12)n−1+11−12)=6(1−12n)
+ C(n)=∑k=0n−12k=  1−2n 1−2 =2n−1 
+Now, use regula falsi to find the root of  (C(n)−B(n)) 
+
+ F(n):=C(n)−B(n)=62n+2n−7 
+
+Estimated root (1st iteration):
+
+ x̂ =  x1F(x2)−x2F(x1) F(x2)−F(x1) =  2×1.75+3×1.5 1.75+1.5 = 3213 ≈ 2.4615 
+To find the exact root, let y=2nso that we seek to solve 6/y+y−7 = 0.  Multiply by y to get the quadratic equation y2−7y+6=0 which has roots y=1 (which is spurious here since n cannot be 0) and y=6 (the root we want). Thus n = log2(6) ≈ 2.5849625 and our estimation has an error of 4.78%.
+
+
+== Example code ==
+This example program, written in the C programming language, is an example of the Illinois algorithm.
+To find the positive number x where cos(x) = x3, the equation is transformed into a root-finding form f (x) = cos(x) − x3 = 0.
+
+After running this code, the final answer is approximately
+0.865474033101614.
+
+
+== See also ==
+ITP method, a variation with guaranteed minmax and superlinear convergence
+Ridders' method, another root-finding method based on the false position method
+Brent's method
+
+
+== References ==
+
+
+== Further reading ==
+Burden, Richard L.; Faires, J. Douglas (2000). Numerical Analysis (7th ed.). Brooks/Cole. ISBN 0-534-38216-9.
+Sigler, L.E. (2002). Fibonacci's Liber Abaci, Leonardo Pisano's Book of Calculation. Springer-Verlag. ISBN 0-387-40737-5.
+Roberts, A.M. (2020). "Mathematical Philology in the Treatise on Double False Position in an Arabic Manuscript at Columbia University". Philological Encounters. 5 (3–4): 3–4. doi:10.1163/24519197-BJA10007. S2CID 229538951. (On a previously unpublished treatise on Double False Position in a medieval Arabic manuscript.)

@@ -1,0 +1,64 @@
+The Faber–Jackson relation provided the first empirical power-law relation between the luminosity L and the central stellar velocity dispersion σ of elliptical galaxy, and was presented by the astronomers Sandra Faber and Robert Earl Jackson in 1976.    Their relation can be expressed mathematically as:
+
+L∝σγ
+with the index γ approximately equal to 4.
+In 1962, Rudolph Minkowski had presented a first attempt to measure a correlation between luminosity and line width, as first described for early-type galaxies in the Virgo Cluster by W.W. Morgan and N.U. Mayall, and wrote that a "correlation between velocity dispersion and [luminosity] exists, but it is poor" and that "it seems important to extend the observations to more objects, especially at low and medium absolute magnitudes".  This was important because the value of γ depends on the range of galaxy luminosities that is fitted, with a value of 2 for low-luminosity elliptical galaxies discovered by a team led by Roger Davies, and a value of 5 reported by Paul L. Schechter for luminous elliptical galaxies.
+The Faber–Jackson relation is understood as a projection of the fundamental plane of elliptical galaxies.  One of its main uses is as a tool for determining distances to external galaxies. Recent theoretical work led by Harry Desmond and Risa H. Wechsler tested whether galaxy formation models based on dark matter can fully explain the Faber–Jackson relation. These models account for some key trends, specifically how galaxy structure and brightness affect the Fundamental Plane. However, they predict more variation than what is seen in observations, suggesting there may be additional hidden relationships between galaxies and their dark matter halos that are not yet fully understood.
+
+
+== Theory ==
+The gravitational potential of a mass distribution of radius R and mass M is given by the expression:
+
+U=−αGM2R
+Where α is a constant depending e.g. on the density profile of the system and G is the gravitational constant. For a constant density, α =35
+The kinetic energy is:
+
+K=12MV2=32Mσ2
+(Recall σ is the 1-dimensional velocity dispersion. Therefore, 3σ2=V2.) From the virial theorem (2K+U=0 ) it follows
+
+σ2=15GMR.
+If we assume that the mass to light ratio, M/L, is constant, e.g. M∝L we can use this and the above expression to obtain a relation between R and σ2:
+
+R∝LGσ2.
+Let us introduce the  surface brightness, B=L/(4πR2) and assume this is a constant 
+(which from a fundamental theoretical point of view, is a totally unjustified assumption) to get
+
+L=4πR2B.
+Using this and combining it with the relation between R and L, this results in
+
+L∝4π(LGσ2)2B
+and by rewriting the above expression, we finally obtain the relation between luminosity and velocity dispersion:
+
+L∝σ44πG2B,
+that is
+
+L∝σ4.
+Given that massive galaxies originate from homologous merging, and the fainter ones from dissipation, the assumption of constant surface brightness can no longer be supported.  Empirically, surface brightness exhibits a peak at about  MV=−23.  The revised relation then becomes
+
+L∝σ3.1
+for the less massive galaxies, and
+
+L∝σ15.0
+for the more massive ones.  With these revised formulae, the fundamental plane splits into two planes inclined by about 11 degrees to each other.
+A 2024 study by Sadhu & Tian examined the baryonic Faber–Jackson relation (BFJR) in galaxy groups and clusters, finding that its behavior aligns with predictions from MOdified Newtonian Dynamics (MOND). Their results suggest that galaxy group dynamics may be explained primarily by baryonic mass and indicate possible deviations from standard dark matter density profiles in some systems.
+Even first-ranked cluster galaxies do not have constant surface brightness.  A claim supporting constant surface brightness was presented by astronomer Allan R. Sandage in 1972 based on three logical arguments and his own empirical data.  In 1975, Donald Gudehus showed that each of the logical arguments was incorrect and that first-ranked cluster galaxies exhibited a standard deviation of about half a magnitude.
+
+
+== Estimating distances to galaxies ==
+Like the Tully–Fisher relation, the Faber–Jackson relation provides a means of estimating the distance to a galaxy, which is otherwise hard to obtain, by relating it to more easily observable properties of the galaxy.  In the case of elliptical galaxies, if one can measure the central stellar velocity dispersion, which can be done relatively easily by using spectroscopy to measure the Doppler shift of light emitted by the stars, then one can obtain an estimate of the true luminosity of the galaxy via the Faber–Jackson relation.  This can be compared to the apparent magnitude of the galaxy, which provides an estimate of the distance modulus and, hence, the distance to the galaxy.
+By combining a galaxy's central velocity dispersion with measurements of its central surface brightness and radius parameter, it is possible to improve the estimate of the galaxy's distance even more. This standard yardstick, or "reduced galaxian radius-parameter", rg, devised by Gudehus in 1991, can yield distances, free of systematic bias, accurate to about 31%.
+
+
+== See also ==
+Fundamental plane (elliptical galaxies)
+M–sigma relation
+Sigma-D relation
+Tully–Fisher relation
+
+
+== References ==
+
+
+== External links ==
+The original paper by Faber & Jackson
+Gudehus's revision of the Faber–Jackson relation

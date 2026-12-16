@@ -1,0 +1,35 @@
+The Karlsruhe Nuclide Chart (German: Karlsruher Nuklidkarte) is a widespread table of nuclides in print.
+
+
+== Characteristics ==
+It is a two-dimensional graphical representation in the Segrè-arrangement with the neutron number N on the abscissa and the proton number Z on the ordinate. Each nuclide is represented at the intersection of its respective neutron and proton number by a small square box with the chemical symbol and the nucleon number A. By columnar subdivision of such a box, in addition to ground states, nuclear isomers can also be shown. 
+The coloring of a box shows, in addition to the existing text entries, the observed types of radioactive decay of the nuclide and a rough classification of their relative shares: 
+
+stable, nonradioactive nuclides: completely black,
+primordial radionuclides: partially black,
+proton emission: orange,
+alpha decay: yellow,
+beta plus decay/electron capture: red,
+isomeric transition (gamma decay, internal conversion): white,
+beta minus decay: blue,
+spontaneous fission: green,
+cluster emission: violet,
+neutron emission: light blue.
+Segmentation of the box's colouring roughly represents the branching fractions of the various observed decays of the nuclide. A box divided diagonally into equal segments corresponds to a branching fraction in the range 5-95%, whereas a small triangle in the corner indicates a branching fraction of less than or equal to 5% for a given decay.
+For each radionuclide its field includes (if known) information about its half-life and essential energies of the emitted radiation, for stable nuclides and primordial radionuclides there are data on mole fraction abundances in the natural isotope mixture of the corresponding chemical element. Furthermore, for many nuclides cross sections for nuclear reactions with thermal neutrons are quoted, usually for the (n, γ)-reaction (neutron capture), partly fission cross sections for the induced nuclear fission and cross sections for the (n, α)-reaction or (n, p)-reaction. For the chemical elements cross sections and standard atomic weights (both averaged over natural isotopic composition) are specified (the relative atomic masses partially as an interval to reflect the variability of the composition of the element's natural isotope mixture). For the nuclear fission of 235U and 239Pu with thermal neutrons, percentage isobaric chain yields of fission products are listed.
+
+
+== History, editions ==
+The first printed edition of the Karlsruhe Nuclide Chart of 1958 in the form of a wall chart was created by Walter Seelmann-Eggebert and his assistant Gerda Pfennig. Walter Seelmann-Eggebert was director of the Radiochemistry Institute in the 1956 founded Kernreaktor Bau- und Betriebsgesellschaft mbH ('Nuclear Reactor Construction and Operating Company Ltd.') in Karlsruhe, Germany (a predecessor institution of the later (Kern-)Forschungszentrum Karlsruhe, 'Karlsruhe (Nuclear) Research Center,' nowadays Karlsruhe Institute of Technology) and appointed professor of radiochemistry at the Karlsruhe Technical University. Radiochemical isotope courses were held at the institute, and in the context of these teaching courses the Karlsruhe Nuclide Chart arose, which was intended to be a well-structured overview of the essential properties of the nuclides already known at that time.
+In the following decades, the Karlsruhe Nuclide Chart was published and revised several times. In addition to other co-authors, Seelmann-Eggebert (d. 1988) was involved up to the 5th edition in 1981, Pfennig (d. 2017) up to the 9th edition in 2015. In 2006, the management of the Karlsruhe Nuclide Chart changed over from Forschungszentrum Karlsruhe to the Institute for Transuranium Elements (ITU) of the Joint Research Centre (JRC) of the European Commission (EC), then in 2012 to Nucleonica GmbH, a spin-off company of the JRC-ITU.
+The following summary table regarding the individual editions of the Karlsruhe Nuclide Chart also expresses the scientific progress in the field of discovery/exploration of the nuclides and new chemical elements.
+
+? = Sources incongruent or explicit/implicit numerical data missing or inclusion of nuclear isomers in figures unclear.
+
+
+== Versions ==
+The Karlsruhe Nuclide Chart is primarily published as a fold-out chart (size A4) or as a wall chart (size 0.96 m × 1.40 m). There are also larger sizes (roll map, auditorium chart and "carpet"). Since 2014, an internet-based version "Karlsruhe Nuclide Chart Online (KNCO)" with regular updates is offered via the Nucleonica nuclear science internet portal. To support nuclear education, a simplified school version, the KNClight  has been developed.
+The largest known version of the Karlsruhe Nuclide Chart is located in the Reactor Institute Delft, being 13 m × 19 m in size.
+
+
+== References ==

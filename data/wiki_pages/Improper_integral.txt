@@ -1,0 +1,215 @@
+In mathematical analysis, an improper integral is an extension of the notion of a definite integral to cases that violate the usual assumptions for that kind of integral. In the context of Riemann integrals (or, equivalently, Darboux integrals), this typically involves unboundedness, either of the set over which the integral is taken or of the integrand (the function being integrated), or both. It may also involve bounded but not closed sets or bounded but not continuous functions. While an improper integral is typically written symbolically just like a standard definite integral, it actually represents a limit of a definite integral or a sum of such limits; thus improper integrals are said to converge or diverge. If a regular definite integral (which may retronymically be called a proper integral) is worked out as if it is improper, the same answer will result.
+In the simplest case of a real-valued function of a single variable integrated in the sense of Riemann (or Darboux) over a single interval, improper integrals may be in any of the following forms:
+
+∫a∞f(x)dx
+∫−∞bf(x)dx
+∫−∞∞f(x)dx
+∫abf(x)dx, where f(x) is undefined or discontinuous somewhere on [a,b]
+The first three forms are improper because the integrals are taken over an unbounded interval. (They may be improper for other reasons, as well, as explained below.) Such an integral is sometimes described as being of the "first" type or kind if the integrand otherwise satisfies the assumptions of integration. Integrals in the fourth form that are improper because f(x) has a vertical asymptote somewhere on the interval [a,b] may be described as being of the "second" type or kind. Integrals that combine aspects of both types are sometimes described as being of the "third" type or kind.
+In each case above, the improper integral must be rewritten using one or more limits, depending on what is causing the integral to be improper. For example, in case 1, if f(x) is continuous on the entire interval [a,∞), then
+
+∫a∞f(x)dx=limb→∞∫abf(x)dx.
+The limit on the right is taken to be the definition of the integral notation on the left.
+If f(x) is only continuous on (a,∞) and not at a itself, then typically this is rewritten as
+
+∫a∞f(x)dx=limt→a+∫tcf(x)dx+limb→∞∫cbf(x)dx,
+for any choice of c>a. Here both limits must converge to a finite value for the improper integral to be said to converge. This requirement avoids the ambiguous case of adding positive and negative infinities (i.e., the "∞−∞" indeterminate form). Alternatively, an iterated limit could be used or a single limit based on the Cauchy principal value.
+If f(x) is continuous on [a,d) and (d,∞), with a discontinuity of any kind at d, then
+
+∫a∞f(x)dx=limt→d−∫atf(x)dx+limu→d+∫ucf(x)dx+limb→∞∫cbf(x)dx,
+for any choice of c>d. The previous remarks about indeterminate forms, iterated limits, and the Cauchy principal value also apply here.
+The function f(x) can have more discontinuities, in which case even more limits would be required (or a more complicated principal value expression).
+Cases 2–4 are handled similarly. See the examples below.
+Improper integrals can also be evaluated in the context of complex numbers, in higher dimensions, and in other theoretical frameworks such as Lebesgue integration or Henstock–Kurzweil integration. Integrals that are considered improper in one framework may not be in others.
+
+
+== Examples ==
+The original definition of the Riemann integral does not apply to a function such as 1/x2 on the interval [1, ∞), because in this case the domain of integration is unbounded. However, the Riemann integral can often be extended by continuity, by defining the improper integral instead as a limit
+
+∫1∞dxx2=limb→∞∫1bdxx2=limb→∞(−1b+11)=1.
+The narrow definition of the Riemann integral also does not cover the function 1/x on the interval [0, 1]. The problem here is that the integrand is unbounded in the domain of integration. In other words, the definition of the Riemann integral requires that both the domain of integration and the integrand be bounded. However, the improper integral does exist if understood as the limit
+
+∫01dxx=lima→0+∫a1dxx=lima→0+(2−2a)=2.
+Sometimes integrals may have two singularities where they are improper. Consider, for example, the function 1/((x + 1)√x) integrated from 0 to ∞ (shown right). At the lower bound of the integration domain, as x goes to 0 the function goes to ∞, and the upper bound is itself ∞, though the function goes to 0. Thus this is a doubly improper integral. Integrated, say, from 1 to 3, an ordinary Riemann sum suffices to produce a result of π/6. To integrate from 1 to ∞, a Riemann sum is not possible. However, any finite upper bound, say t (with t > 1), gives a well-defined result, 2 arctan(√t) − π/2. This has a finite limit as t goes to infinity, namely π/2. Similarly, the integral from 1/3 to 1 allows a Riemann sum as well, coincidentally again producing π/6. Replacing 1/3 by an arbitrary positive value s (with s < 1) is equally safe, giving π/2 − 2 arctan(√s). This, too, has a finite limit as s goes to zero, namely π/2. Combining the limits of the two fragments, the result of this improper integral is
+∫0∞dx(1+x)x=lims→0+∫s1dx(1+x)x+limt→∞∫1tdx(1+x)x=lims→0+(π2−2arctan⁡s)+limt→∞(2arctan⁡t−π2)=π2+(π−π2)=π.
+This process does not guarantee success; a limit might fail to exist, or might be infinite. For example, over the bounded interval from 0 to 1 the integral of 1/x does not converge; and over the unbounded interval from 1 to ∞ the integral of 1/√x does not converge.
+
+It might also happen that an integrand is unbounded near an interior point, in which case the integral must be split at that point. For the integral as a whole to converge, the limit integrals on both sides must exist and must be bounded. For example:
+
+∫−11dxx23=lims→0−∫−1sdxx23+limt→0+∫t1dxx23=lims→0−3(1−−s3)+limt→0+3(1−t3)=3+3=6.
+But the similar integral
+
+∫−11dxx
+cannot be assigned a value in this way, as the integrals above and below zero in the integral domain do not independently converge. (However, see Cauchy principal value.)
+
+
+== Convergence of the integral ==
+An improper integral converges if the limit defining it exists.  Thus for example one says that the improper integral
+
+limt→∞∫atf(x) dx
+exists and is equal to L if the integrals under the limit exist for all sufficiently large t, and the value of the limit is equal to L.
+It is also possible for an improper integral to diverge to infinity.  In that case, one may assign the value of ∞ (or −∞) to the integral. For instance 
+
+limb→∞∫1bdxx=∞.
+However, other improper integrals may simply diverge in no particular direction, such as
+
+limb→∞∫1bxsin⁡(x)dx,
+which does not exist, even as an extended real number. This is called divergence by oscillation.
+A limitation of the technique of improper integration is that the limit must be taken with respect to one endpoint at a time.  Thus, for instance, an improper integral of the form
+
+∫−∞∞f(x)dx
+can be defined by taking two separate limits; to which
+
+∫−∞∞f(x)dx=lima→−∞limb→∞∫abf(x)dx
+provided the double limit is finite. It can also be defined as a pair of distinct improper integrals of the first kind:
+
+lima→−∞∫acf(x)dx+limb→∞∫cbf(x)dx
+where c is any convenient point at which to start the integration. This definition also applies when one of these integrals is infinite, or both if they have the same sign.
+An example of an improper integral where both endpoints are infinite is the Gaussian integral ∫−∞∞e−x2dx=π. An example which evaluates to infinity is ∫−∞∞exdx. But one cannot even define other integrals of this kind unambiguously, such as ∫−∞∞xdx, since the double limit is infinite and the two-integral method
+
+lima→−∞∫acxdx+limb→∞∫cbxdx
+yields an indeterminate form, ∞−∞. In this case, one can however define an improper integral in the sense of Cauchy principal value:
+
+p.v.⁡∫−∞∞xdx=limb→∞∫−bbxdx=0.
+The questions one must address in determining an improper integral are:
+
+Does the limit exist?
+Can the limit be computed?
+The first question is an issue of mathematical analysis. The second one can be addressed by calculus techniques, but also in some cases by contour integration, Fourier transforms and other more advanced methods.
+
+
+== Types of integrals ==
+There is more than one theory of integration. From the point of view of calculus, the Riemann integral theory is usually assumed as the default theory. In using improper integrals, it can matter which integration theory is in play.
+
+For the Riemann integral (or the Darboux integral, which is equivalent to it), improper integration is necessary both for unbounded intervals (since one cannot divide the interval into finitely many subintervals of finite length) and for unbounded functions with finite integral (since, supposing it is unbounded above, then the upper integral will be infinite, but the lower integral will be finite).
+The Lebesgue integral deals differently with unbounded domains and unbounded functions, so that often an integral which only exists as an improper Riemann integral will exist as a (proper) Lebesgue integral, such as ∫1∞dxx2.  On the other hand, there are also integrals that have an improper Riemann integral but do not have a (proper) Lebesgue integral, such as ∫0∞sin⁡xxdx. The Lebesgue theory does not see this as a deficiency: from the point of view of measure theory, ∫0∞sin⁡xxdx=∞−∞ and cannot be defined satisfactorily.  In some situations, however, it may be convenient to employ improper Lebesgue integrals as is the case, for instance, when defining the Cauchy principal value. The Lebesgue integral is more or less essential in the theoretical treatment of the Fourier transform, with pervasive use of integrals over the whole real line.
+For the Henstock–Kurzweil integral, improper integration is not necessary, and this is seen as a strength of the theory: it encompasses all Lebesgue integrable and improper Riemann integrable functions.
+
+
+== Improper Riemann integrals and Lebesgue integrals ==
+
+In some cases, the integral
+
+∫acf(x) dx
+can be defined as an integral (a Lebesgue integral, for instance) without reference to the limit
+
+limb→c−∫abf(x)dx
+but cannot otherwise be conveniently computed.  This often happens when the function f being integrated from a to c has a vertical asymptote at c, or if c = ∞ (see Figures 1 and 2).  In such cases, the improper Riemann integral allows one to calculate the Lebesgue integral of the function.  Specifically, the following theorem holds  (Apostol 1974, Theorem 10.33):
+
+If a function f is Riemann integrable on [a,b] for every b ≥ a, and the partial integrals
+∫ab|f(x)|dx
+are bounded as b → ∞, then the improper Riemann integrals
+∫a∞f(x)dx,and ∫a∞|f(x)|dx
+both exist.  Furthermore, f is Lebesgue integrable on [a, ∞), and its Lebesgue integral is equal to its improper Riemann integral.
+For example, the integral
+
+∫0∞dx1+x2
+can be interpreted alternatively as the improper integral
+
+limb→∞∫0bdx1+x2=limb→∞arctan⁡b=π2,
+or it may be interpreted instead as a Lebesgue integral over the set (0, ∞).  Since both of these kinds of integral agree, one is free to choose the first method to calculate the value of the integral, even if one ultimately wishes to regard it as a Lebesgue integral.  Thus improper integrals are clearly useful tools for obtaining the actual values of integrals.
+In other cases, however, a Lebesgue integral between finite endpoints may not even be defined, because the integrals of the positive and negative parts of f are both infinite, but the improper Riemann integral may still exist.  Such cases are "properly improper" integrals, i.e. their values cannot be defined except as such limits.  For example,
+
+∫0∞sin⁡(x)xdx
+cannot be interpreted as a Lebesgue integral, since
+
+∫0∞|sin⁡(x)x|dx=∞.
+But f(x)=sin⁡(x)x is nevertheless integrable between any two finite endpoints, and its integral between 0 and ∞ is usually understood as the limit:
+
+∫0∞sin⁡(x)xdx=limb→∞∫0bsin⁡(x)xdx=π2.
+
+
+== Singularities ==
+One can speak of the singularities of an improper integral, meaning those points of the extended real number line at which limits are used.
+
+
+== Cauchy principal value ==
+
+Consider the difference in values of two limits:
+
+lima→0+(∫−1−adxx+∫a1dxx)=0,
+lima→0+(∫−1−adxx+∫2a1dxx)=−ln⁡2.
+The former is the Cauchy principal value of the otherwise ill-defined expression
+
+∫−11dxx (which gives −∞+∞).
+Similarly, we have
+
+lima→∞∫−aa2xdxx2+1=0,
+but
+
+lima→∞∫−2aa2xdxx2+1=−ln⁡4.
+The former is the principal value of the otherwise ill-defined expression
+
+∫−∞∞2xdxx2+1 (which gives −∞+∞).
+All of the above limits are cases of the indeterminate form ∞−∞.
+These pathologies do not affect "Lebesgue-integrable" functions, that is, functions the integrals of whose absolute values are finite.
+
+
+== Summability ==
+An improper integral may diverge in the sense that the limit defining it may not exist.  In this case, there are more sophisticated definitions of the limit which can produce a convergent value for the improper integral.  These are called summability methods.
+One summability method, popular in Fourier analysis, is that of Cesàro summation.  The integral
+
+∫0∞f(x)dx
+is Cesàro summable (C, α) if
+
+limλ→∞∫0λ(1−xλ)αf(x) dx
+exists and is finite (Titchmarsh 1948, §1.15).  The value of this limit, should it exist, is the (C, α) sum of the integral.
+An integral is (C, 0) summable precisely when it exists as an improper integral.  However, there are integrals which are (C, α) summable for α > 0 which fail to converge as improper integrals (in the sense of Riemann or Lebesgue). One example is the integral
+
+∫0∞sin⁡xdx
+which fails to exist as an improper integral, but is (C,α) summable for every α > 0.  This is an integral version of Grandi's series.
+
+
+== Multivariable improper integrals ==
+The improper integral can also be defined for functions of several variables. The definition is slightly different, depending on whether one requires integrating over an unbounded domain, such as ℝ2, or is integrating a function with singularities, like f(x,y)=log⁡(x2+y2).
+
+
+=== Improper integrals over arbitrary domains ===
+If f:ℝn→ℝ is a non-negative function that is Riemann integrable over every compact cube of the form [−a,a]n, for a>0, then the improper integral of f over ℝn is defined to be the limit
+
+lima→∞∫[−a,a]nf,
+provided it exists.
+A function on an arbitrary domain A in ℝn is extended to a function f~ on ℝn by zero outside of A:
+
+f~(x)={f(x)x∈A0x∉A
+The Riemann integral of a function over a bounded domain A is then defined as the integral of the extended function f~ over a cube [−a,a]n containing A:  
+
+∫Af=∫[−a,a]nf~.
+More generally, if A is unbounded, then the improper Riemann integral over an arbitrary domain in ℝn is defined as the limit:
+
+∫Af=lima→∞∫A∩[−a,a]nf=lima→∞∫[−a,a]nf~.
+
+
+=== Improper integrals with singularities ===
+If f is a non-negative function which is unbounded in a domain A, then the improper integral of f is defined by truncating f at some cutoff M, integrating the resulting function, and then taking the limit as M tends to infinity.  That is for M>0, set fM=min⁡{f,M}.  Then define
+
+∫Af=limM→∞∫AfM
+provided this limit exists.
+
+
+=== Functions with both positive and negative values ===
+These definitions apply for functions that are non-negative.  A more general function f can be decomposed as a difference of its positive part f+=max⁡{f,0} and negative part f−=max⁡{−f,0}, so
+
+f=f+−f−
+with f+ and f− both non-negative functions.  The function f has an improper Riemann integral if each of f+ and f− has one, in which case the value of that improper integral is defined by
+
+∫Af=∫Af+−∫Af−.
+In order to exist in this sense, the improper integral necessarily converges absolutely, since
+
+∫A|f|=∫Af++∫Af−.
+
+
+== Notes ==
+
+
+== Bibliography ==
+Apostol, T (1974), Mathematical analysis, Addison-Wesley, ISBN 978-0-201-00288-1.
+Apostol, T (1967), Calculus, Vol. 1 (2nd ed.), Jon Wiley & Sons.
+Autar Kaw, Egwu Kalu (2008), Numerical Methods with Applications (1st ed.), autarkaw.com
+Titchmarsh, E (1986), Introduction to the theory of Fourier integrals (2nd ed.), New York, N.Y.: Chelsea Pub. Co., ISBN 978-0-8284-0324-5 {{citation}}: Check date values in: |year= / |publication-date= mismatch (help).
+Cooper, Jeffery (2005), Working analysis, Gulf Professional
+Ghorpade, Sudhir; Limaye, Balmohan (2010), A course in multivariable calculus and analysis, Springer
+
+
+== External links ==
+Numerical Methods to Solve Improper Integrals at Holistic Numerical Methods Institute

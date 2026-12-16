@@ -1,0 +1,96 @@
+D'Alembert's principle, also known as the Lagrange–d'Alembert principle, is a statement of the fundamental classical laws of motion. It is named after its discoverer, the French physicist and mathematician Jean le Rond d'Alembert, and Italian-French mathematician Joseph Louis Lagrange. D'Alembert's principle generalizes the principle of virtual work from static to dynamical systems by introducing forces of inertia which, when added to the applied forces in a system, result in dynamic equilibrium.
+D'Alembert's principle can be applied in cases of kinematic constraints that depend on velocities. The principle does not apply for irreversible displacements, such as sliding friction, and more general specification of the irreversibility is required.
+
+
+== Statement of the principle ==
+The principle states that the sum of the differences between the forces acting on a system of massive particles and the time derivatives of the momenta of the system itself projected onto any virtual displacement consistent with the constraints of the system is zero. Thus, in mathematical notation, d'Alembert's principle is written as follows,
+∑i(𝐅i−mi𝐯˙i−m˙i𝐯i)⋅δ𝐫i=0,
+where:
+
+i is an integer used to indicate (via subscript) a variable corresponding to a particular particle in the system,
+𝐅i is the total applied force (excluding constraint forces) on the i-th particle,
+mi is the mass of the i-th particle,
+𝐯i is the velocity of the i-th particle,
+δ𝐫i is the virtual displacement of the i-th particle, consistent with the constraints.
+Newton's dot notation is used to represent the derivative with respect to time. The above equation is often called d'Alembert's principle, but it was first written in this variational form by Joseph Louis Lagrange.  D'Alembert's contribution was to demonstrate that in the totality of a dynamic system the forces of constraint vanish.  That is to say that the generalized forces 𝐐j need not include constraint forces.  It is equivalent to the somewhat more cumbersome Gauss's principle of least constraint.
+
+
+== Derivations ==
+
+
+=== General case with variable mass ===
+The general statement of d'Alembert's principle mentions "the time derivatives of the momenta of the system." By Newton's second law, the first time derivative of momentum is the force. The momentum of the i-th mass is the product of its mass and velocity:
+𝐩i=mi𝐯i
+and its time derivative is
+𝐩˙i=m˙i𝐯i+mi𝐯˙i.
+In many applications, the masses are constant and this equation reduces to
+𝐩˙i=mi𝐯˙i=mi𝐚i.
+However, some applications involve changing masses (for example, chains being rolled up or being unrolled) and in those cases both terms m˙i𝐯i and mi𝐯˙i have to remain present, giving
+∑i(𝐅i−mi𝐚i−m˙i𝐯i)⋅δ𝐫i=0.
+If the variable mass is ejected with a velocity 𝐰i the principle has an additional term:
+∑i(𝐅i−mi𝐚i−m˙i(𝐯i−𝐰i))⋅δ𝐫i=0.
+
+
+=== Special case with constant mass ===
+Consider Newton's law for a system of particles of constant mass, i. The total force on each particle is
+𝐅i(T)=mi𝐚i,
+where
+
+𝐅i(T) are the total forces acting on the system's particles,
+mi𝐚i are the inertial forces that result from the total forces.
+Moving the inertial forces to the left gives an expression that can be considered to represent quasi-static equilibrium, but which is really just a small algebraic manipulation of Newton's law:
+𝐅i(T)−mi𝐚i=𝟎.
+Considering the virtual work, δW, done by the total and inertial forces together through an arbitrary virtual displacement, δ𝐫i, of the system leads to a zero identity, since the forces involved sum to zero for each particle.
+δW=∑i𝐅i(T)⋅δ𝐫i−∑imi𝐚i⋅δ𝐫i=0
+The original vector equation could be recovered by recognizing that the work expression must hold for arbitrary displacements. Separating the total forces into applied forces, 𝐅i, and constraint forces, 𝐂i, yields
+δW=∑i𝐅i⋅δ𝐫i+∑i𝐂i⋅δ𝐫i−∑imi𝐚i⋅δ𝐫i=0.
+If arbitrary virtual displacements are assumed to be in directions that are orthogonal to the constraint forces (which is not usually the case, so this derivation works only for special cases), the constraint forces don't do any work, ∑i𝐂i⋅δ𝐫i=0. Such displacements are said to be consistent with the constraints. This leads to the formulation of d'Alembert's principle, which states that the difference of applied forces and inertial forces for a dynamic system does no virtual work:
+δW=∑i(𝐅i−mi𝐚i)⋅δ𝐫i=0.
+There is also a corresponding principle for static systems called the principle of virtual work for applied forces.
+
+
+== D'Alembert's principle of inertial forces ==
+D'Alembert showed that one can transform an accelerating rigid body into an equivalent static system by adding the so-called "inertial force"  and "inertial torque" or moment. The inertial force must act through the center of mass and the inertial torque can act anywhere. The system can then be analyzed exactly as a static system subjected to this "inertial force and moment" and the external forces. The advantage is that in the equivalent static system one can take moments about any point (not just the center of mass). This often leads to simpler calculations because any force (in turn) can be eliminated from the moment equations by choosing the appropriate point about which to apply the moment equation (sum of moments = zero). Even in the course of Fundamentals of Dynamics and Kinematics of machines, this principle helps in analyzing the forces that act on a link of a mechanism when it is in motion. In textbooks of engineering dynamics, this is sometimes referred to as d'Alembert's principle. 
+Some educators caution that attempts to use d'Alembert inertial mechanics lead students to make frequent sign errors. A potential cause for these errors is the sign of the inertial forces. Inertial forces can be used to describe an apparent force in a non-inertial reference frame that has an acceleration 𝐚 with respect to an inertial reference frame. In such a non-inertial reference frame, a mass that is at rest and has zero acceleration in an inertial reference system, because no forces are acting on it, will still have an acceleration −𝐚 and an apparent inertial, or pseudo or fictitious force −m𝐚 will seem to act on it: in this situation the inertial force has a minus sign.
+
+
+== Dynamic equilibrium ==
+D'Alembert's form of the principle of virtual work states that a system of rigid bodies is in dynamic equilibrium when the virtual work of the sum of the applied forces and the inertial forces is zero for any virtual displacement of the system.  Thus, dynamic equilibrium of a system of n rigid bodies with m generalized coordinates requires
+δW=(Q1+Q1∗)δq1+⋯+(Qm+Qm∗)δqm=0,
+for any set of virtual displacements δqj with Qj being a generalized applied force and  Qj∗ being a generalized inertia force.  This condition yields m equations,
+Qj+Qj∗=0,j=1,…,m, 
+which can also be written as
+ddt∂T∂q˙j−∂T∂qj=Qj,j=1,…,m.
+The result is a set of m equations of motion that define the dynamics of the rigid body system.
+
+
+== Formulation using the Lagrangian ==
+D'Alembert's principle can be rewritten in terms of the Lagrangian L=T−V of the system as a generalized version of Hamilton's principle for the case of point particles, as follows,
+δ∫t1t2L(𝐫,𝐫˙,t)dt+∑i∫t1t2𝐅i⋅δ𝐫idt=0,
+where:
+
+𝐫=(𝐫1,...,𝐫N)
+𝐅i are the applied forces
+δ𝐫i is the virtual displacement of the i-th particle, consistent with the constraints ∑i𝐂i⋅δ𝐫i=0
+the critical curve satisfies the constraints ∑i𝐂i⋅𝐫˙i=0
+With the Lagrangian
+L(𝐫,𝐫˙,t)=∑i12mi𝐫˙i2,
+the previous statement of d'Alembert principle is recovered.
+
+
+== Generalization for thermodynamics ==
+An extension of d'Alembert's principle can be used in thermodynamics. For instance, for an adiabatically closed thermodynamic system described by a Lagrangian depending on a single entropy S and with constant masses mi, such as
+L(𝐫,𝐫˙,S,t)=∑i12mi𝐫˙i2−V(𝐫,S),
+it is written as follows
+δ∫t1t2L(𝐫,𝐫˙,S,t)dt+∑i∫t1t2𝐅i⋅δ𝐫idt=0,
+where the previous constraints ∑i𝐂i⋅δ𝐫i=0 and ∑i𝐂i⋅𝐫˙i=0 are generalized to involve the entropy as:
+
+∑i𝐂i⋅δ𝐫i+TδS=0
+∑i𝐂i⋅𝐫˙i+TS˙=0.
+Here T=∂V/∂S is the temperature of the system, 𝐅i are the external forces, 𝐂i are the internal dissipative forces. It results in the mechanical and thermal balance equations:
+mi𝐚i=−∂V∂𝐫i+𝐂i+𝐅i,i=1,...,NTS˙=−∑i𝐂i⋅𝐫˙i.
+Typical applications of the principle include thermo-mechanical systems, membrane transport, and chemical reactions.
+For δS=S˙=0 the classical d'Alembert principle and equations are recovered.
+
+
+== References ==

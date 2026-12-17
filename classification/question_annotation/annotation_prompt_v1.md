@@ -1,4 +1,4 @@
-# Annotation prompt — first annotation of the full corpus (V1 labels)
+# Annotation prompt: first annotation of the full corpus (V1 labels)
 
 Model: Claude Opus 5.5, claude.ai web interface, new conversation (no prior context).
 Attachment: an Excel workbook whose `dev_guidelines_v1` sheet contains guidelines v1 (see `guidelines_v1.md`), with the questions of the corpus.
@@ -38,7 +38,7 @@ For **The Reasoning type (multi-label classification)**
 | Hypothesis | Involve courterfactual or speculative reasoning, or a creative generation | if Los Angeles was on the east coast of the U.S., what would be the time difference between Los Angeles and Paris? <br><br> Rewrite the events surrounding Hippolytus as a news report. |
 
 **Rules for classification:**
-    * For each question, add the corresponding openness type and the corresponding the reasoning type(s).
+For each question, add the corresponding openness type and the corresponding the reasoning type(s).
 - A question may require one or multiple reasoning types so select every label that applies. However, a question can just have one openness type. 
 - Only use the label names listed above, spelled exactly as shown and in the same other as provided when there are multiple labels.
 - There are constraints regarding labels combinaison: 

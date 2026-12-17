@@ -10,7 +10,7 @@ Create a `.env` file in the root of the hipporag directory and fill in the requi
 
 ```env
 # LLM
-OPENAI_BASE_URL=https://mon_llmproxy/v1
+OPENAI_BASE_URL=https://mon_llm/v1
 OPENAI_API_KEY=sk-xxxx
 
 # Embedding
